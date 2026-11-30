@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requests| RickshawSync</title>
+    <link rel="stylesheet" href="requests.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="link">
+            <img src="../images/rickshaw.jpg" alt="RickshawSync logo" class="logo">
+            <p><b>RickshawSync</b>
+                <small>Employee Portal</small></p>
+        </a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registration.html">Rickshaw Registration</a>
+            <a href="stations.html">Area & Stations</a>
+            <a href="requests.html" class="active">Employee Requests</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+    <main>
+        <section class="E_request">
+            <small>EMPLOYEE REQUEST</small>
+            <h1>Submit a New Employee Request</h1>
+            <p>Send a request to Admin for adding a new employee to the system.</p>
+        </section>
+        <section class="panel">
+            <h2>Request Form</h2>
+            <form id="employeeRequestForm" onsubmit="return validateEmployeeRequest()">
+                <label for="requestName">Employee Name</label>
+                <input type="text" id="requestName" class="requestName">
+                <label for="requestEmail">Email</label>
+                <input type="email" id="requestEmail" class="requestEmail">
+                <label for="requestPhone">Phone Number</label>
+                <input type="text" id="requestPhone" class="requestPhone">
+                <label for="requestReason">Reason for Request</label>
+                <textarea id="requestReason" class="requestReason"></textarea>
+                <div class="form_actions">
+                    <input type="submit" value="Validate Request">
+                </div>
+                  <p id="error" class="error"></p>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>My Submitted Requests</h2>
+                <table>
+                        <tr>
+                            <th>Date</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                        </tr>
+                    <tbody id="employeeRequests">
+
+                    <tr>
+                      <td>2026-11-20</td>
+                      <td>Rahim Ahmed</td>
+                      <td>rahim@example.com</td>
+                      <td>Request to add a new employee</td>
+                      <td>Pending</td>
+                      </tr>
+
+                    <tr>
+                    <td>2026-11-18</td>
+                    <td>Karim Hasan</td>
+                    <td>karim@example.com</td>
+                    <td>Need an employee for the Uttara station</td>
+                    <td>Approved</td>
+                   </tr>
+
+                  <tr>
+                  <td>2026-11-15</td>
+                  <td>Hasan Ali</td>
+                  <td>hasan@example.com</td>
+                  <td>Request for additional staff</td>
+                 <td>Pending</td>
+                </tr>
+
+                <tr>
+                <td>2026-11-12</td>
+               <td>Sakib Hossain</td>
+               <td>sakib@example.com</td>
+              <td>Need support for station management</td>
+           <td>Rejected</td>
+            </tr>
+</tbody>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 RickshawSync · Employee Portal </footer>
+    <script src="employee.js"></script>
+</body>
+</html>

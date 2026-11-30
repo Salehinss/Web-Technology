@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Signup | RickshawSync</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body class="auth-page">
+    <main class="auth-main">
+        <section class="auth-box">
+            <div class="auth-title">
+                <img src="images/rickshaw.jpg" class="logo" alt="Rickshaw illustration">
+                <h1>Customer Signup</h1>
+                <p>Enter your contact details. Login setup will be added later.</p>
+            </div>
+            <form onsubmit="return validateSignup()" novalidate>
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="example@gmail.com">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="01XXXXXXXXX">
+                <p><input type="checkbox" id="terms"> I agree to the Terms and Conditions.</p>
+                <p id="error" class="error"></p>
+                <div class="form-actions">
+                    <a class="btn-secondary" href="index.html">Back to Login</a>
+                    <input type="submit" value="Create Account">
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RickshawSync | Login</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body class="auth-page">
+    <main class="auth-main">
+        <div class="auth-title">
+            <img src="images/rickshaw.jpg" class="logo" alt="Rickshaw illustration">
+            <h1>RickshawSync</h1>
+            <p>Rickshaw service and management system</p>
+        </div>
+        <div class="login-grid">
+            <section class="auth-box">
+                <h2>Customer Login</h2>
+
+                <form novalidate onsubmit="return validateLogin('customerEmail', 'customerPassword', 'customerError', 'customer/dashboard.html');">
+
+                    <label for="customerEmail">Email</label>
+                    <input type="email" id="customerEmail">
+
+                    <label for="customerPassword">Password</label>
+                    <input type="password" id="customerPassword">
+
+                    <p id="customerError" class="error"></p>
+
+                    <div class="form-actions">
+                        <button type="submit">Customer Login</button>
+                    </div>
+                </form>
+
+                <p>New customer? <a href="signup.html">Create an account</a></p>
+            </section>
+
+            <section class="auth-box">
+                <h2>Employee Login</h2>
+
+                <form novalidate onsubmit="return validateLogin('employeeEmail', 'employeePassword', 'employeeError', 'employee/dashboard.html');">
+
+                    <label for="employeeEmail">Email</label>
+                    <input type="email" id="employeeEmail">
+
+                    <label for="employeePassword">Password</label>
+                    <input type="password" id="employeePassword">
+
+                    <p id="employeeError" class="error"></p>
+
+                    <div class="form-actions">
+                        <button type="submit">Employee Login</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer class="auth-footer">© 2026 RickshawSync · Customer and Employee Login</footer>
+    <script src="common.js"></script>
+</body>
+
+</html>

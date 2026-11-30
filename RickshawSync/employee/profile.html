@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | RickshawSync</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="link">
+            <img src="../images/rickshaw.jpg" alt="RickshawSync logo" class="logo">
+            <p><b>RickshawSync</b>
+                <small>Employee Portal</small>
+            </p>
+        </a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registration.html">Rickshaw Registration</a>
+            <a href="stations.html">Area & Stations</a>
+            <a href="requests.html">Employee Requests</a>
+            <a href="profile.html" class="active">Profile</a>
+        </nav>
+    </header>
+    <main>
+        <section class="profile">
+            <small>MY ACCOUNT</small>
+            <h1>Update Employee Profile</h1>
+            <p>Update your name, phone number and email address.</p>
+        </section>
+        <section class="panel">
+            <h2>Profile Information</h2>
+            <form id="employeeProfileForm" onsubmit="return validateEmployeeProfile()">
+                <label for="Empname">Full Name</label>
+                <input type="text" id="Empname" name="Empname">
+                <label for="Empno">Phone Number</label>
+                <input type="tel" id="Empno" name="Empno">
+                <label for="Empemail">Email</label>
+                <input type="email" id="Empemail" name="Empemail">
+                <div class="form_actions">
+                    <input type="submit" value="Validate Profile">
+                </div>
+                <p id="error" class="error"></p>
+            </form>
+        </section>
+    </main>
+    <footer>© 2026 RickshawSync · Employee Portal</footer>
+    <script src="employee.js"></script>
+</body>
+</html>

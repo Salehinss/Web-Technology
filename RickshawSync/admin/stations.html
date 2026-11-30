@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stations | RickshawSync</title>
+    <link rel="stylesheet" href="stations.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="brand">
+            <img src="../images/rickshaw.jpg" class="logo" alt="RickshawSync logo">
+            <span><b>RickshawSync</b><small>Admin Portal</small></span>
+        </a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="records.html">Manage Records</a>
+            <a href="fares.html">Fare List</a>
+            <a href="stations.html" class="active">Charging Stations</a>
+            <a href="complaints.html">Complaints</a>
+            <a href="admins.html">Admin Accounts</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero"><small>CHARGING STATION MANAGEMENT</small>
+            <h1>Add and Manage Charging Stations</h1>
+            <p>Employees can select these stations when registering or updating rickshaws.</p>
+        </section>
+        <section class="panel">
+            <h2>Charging Station Form</h2>
+            <form id="adminStationForm" onsubmit="return validateChargingStation()" novalidate>
+
+                <input type="hidden" id="stationId">
+
+                <div class="station-fields">
+
+                    <div class="station-row">
+                        <div>
+                            <label for="stationName">Station Name</label>
+                            <input type="text" id="stationName">
+                        </div>
+
+                        <div>
+                            <label for="stationArea">Area</label>
+                            <input type="text" id="stationArea">
+                        </div>
+                    </div>
+
+                    <label for="stationAddress">Address</label>
+                    <textarea id="stationAddress"></textarea>
+
+                </div>
+
+                <div class="form-actions">
+                    <input type="submit" value="Validate Station">
+                    <input type="reset" value="Clear">
+                </div>
+
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Charging Station Records</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Station Name</th>
+                            <th>Area</th>
+                            <th>Address</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminStations"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 RickshawSync · Admin Portal </footer>
+    <script src="admin.js"></script>
+    <script>
+        adminStations();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admins | RickshawSync</title>
+    <link rel="stylesheet" href="admins.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="brand">
+            <img src="../images/rickshaw.jpg" class="logo" alt="RickshawSync logo">
+            <span><b>RickshawSync</b><small>Admin Portal</small></span>
+        </a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="records.html">Manage Records</a>
+            <a href="fares.html">Fare List</a>
+            <a href="stations.html">Charging Stations</a>
+            <a href="complaints.html">Complaints</a>
+            <a href="admins.html" class="active">Admin Accounts</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero"><small>ADMIN ACCOUNT MANAGEMENT</small>
+            <h1>Create Another Admin</h1>
+            <p>Add an administrator and select their role.</p>
+        </section>
+        <section class="panel">
+            <h2>Admin Account Form</h2>
+            <form id="adminAdminForm" onsubmit="return validateAdminAccount()" novalidate>
+                <input type="hidden" id="adminAccountId">
+                <label for="newAdminName">Name</label>
+                <input type="text" id="newAdminName">
+
+                <label for="newAdminEmail">Email</label>
+                <input type="email" id="newAdminEmail">
+
+                <label for="newAdminRole">Admin Role</label>
+                <select id="newAdminRole">
+                    <option value="">Select Role</option>
+                    <option value="Super Admin">Super Admin</option>
+                    <option value="Finance Admin">Finance Admin</option>
+                    <option value="Operations Admin">Operations Admin</option>
+                    <option value="Complaint Officer">Complaint Officer</option>
+                </select>
+                <div class="form-actions">
+                    <input type="submit" value="Validate Admin">
+                    <input type="reset" value="Clear">
+                </div>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Admin Accounts</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminAccounts"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 RickshawSync · Admin Portal · Classroom Demo</footer>
+    <script src="admin.js"></script>
+    <script>
+        adminAccounts();
+    </script>
+</body>
+
+</html>

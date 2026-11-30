@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaints | RickshawSync</title>
+    <link rel="stylesheet" href="complaints.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="dashboard.html" class="brand">
+            <img src="../images/rickshaw.jpg" class="logo" alt="RickshawSync logo">
+            <span>
+                <b>RickshawSync</b>
+                <small>Admin Portal</small>
+            </span>
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="records.html">Manage Records</a>
+            <a href="fares.html">Fare List</a>
+            <a href="stations.html">Charging Stations</a>
+            <a href="complaints.html" class="active">Complaints</a>
+            <a href="admins.html">Admin Accounts</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <small>COMPLAINT REVIEW</small>
+            <h1>Customer Complaints and Actions</h1>
+            <p>Review complaints for the related rickshaw rider.</p>
+        </section>
+
+        <section class="panel">
+
+            <h2>Update Complaint Information</h2>
+
+            <form id="complaintForm" onsubmit="return updateComplaint()">
+
+                <label for="inputDate">Date</label>
+                <input type="text" id="inputDate" readonly>
+
+                <label for="inputName1">Customer Name</label>
+                <input type="text" id="inputName1" readonly>
+
+                <label for="inputRoom">Rickshaw Number</label>
+                <input type="text" id="inputRoom" readonly>
+
+                <label for="inputName2">Rider Name</label>
+                <input type="text" id="inputName2" readonly>
+
+                <label for="inputIssue">Complaint Details</label>
+                <input type="text" id="inputIssue" readonly>
+
+                <label for="inputStatus">Action Taken</label>
+                <select id="inputStatus">
+                    <option value="Pending">Pending</option>
+                    <option value="Resolved">Resolved</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <div class="form-actions">
+                    <input type="submit" value="Update Complaint">
+
+                    <input type="reset" value="Clear">
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Complaint Records</h2>
+
+            <div class="table-wrap">
+
+                <table>
+
+
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Customer</th>
+                            <th>Rickshaw No.</th>
+                            <th>Rider</th>
+                            <th>Details</th>
+                            <th>Action Taken</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminComplaints">
+
+                        <tr ondblclick="editComplaint(this)">
+                            <td>23-11-2026</td>
+                            <td>Sakib</td>
+                            <td>R-102</td>
+                            <td>Hasan</td>
+                            <td>Overcharging</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+
+                        <tr ondblclick="editComplaint(this)">
+                            <td>24-11-2026</td>
+                            <td>Nayeem</td>
+                            <td>R-205</td>
+                            <td>Rafi</td>
+                            <td>Noise Complaint</td>
+                            <td><span class="status">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 RickshawSync · Admin Portal
+    </footer>
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

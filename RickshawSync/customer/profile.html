@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | RickshawSync</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="brand">
+            <img src="../images/rickshaw.jpg" 
+                 class="logo" 
+                 alt="RickshawSync logo">
+            <span><b>RickshawSync</b><small>Customer Portal</small></span>
+        </a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="availability.html">Availability</a>
+            <a href="booking.html">Day Booking</a>
+            <a href="complaints.html">Complaints</a>
+            <a href="donations.html">Donations</a>
+            <a href="fares.html">Fare List</a>
+            <a href="profile.html" class="active">Profile</a>
+        </nav>
+    </header>
+    <main>
+
+<section class="hero">
+    <small>MY ACCOUNT</small>
+    <h1>Update Customer Profile</h1>
+    <p>You can update your name, phone number and email address.</p>
+</section>
+
+<section class="panel">
+    <h2>Profile Information</h2>
+    <form id="customerProfileForm" onsubmit="return validateCustomerProfile()">
+        <label for="profileName">Full Name</label>
+        <input type="text" id="profileName">
+        <label for="profilePhone">Phone Number</label>
+        <input type="text" id="profilePhone">
+        <label for="profileEmail">Email</label>
+        <input type="email" id="profileEmail">
+        <div class="form-actions">
+            <input type="submit" value="Validate Profile">
+        </div>
+    </form>
+</section>
+
+    </main>
+    <footer>© 2026 RickshawSync · Customer Portal · Classroom Demo</footer>
+    <script src="customer.js"></script>
+</body>
+</html>

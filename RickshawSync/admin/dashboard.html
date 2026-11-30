@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | RickshawSync</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="brand">
+            <img src="../images/rickshaw.jpg" class="logo" alt="RickshawSync logo">
+            <span><b>RickshawSync</b><small>Admin Portal</small></span>
+        </a>
+        <nav><a href="dashboard.html" class="active">Dashboard</a>
+            <a href="records.html">Manage Records</a>
+            <a href="fares.html">Fare List</a>
+            <a href="stations.html">Charging Stations</a>
+            <a href="complaints.html">Complaints</a><a href="admins.html">Admin Accounts</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero"><small>ADMINISTRATOR DASHBOARD</small>
+            <h1>RickshawSync Management</h1>
+            <p>Manage customers, employees, rickshaws, fares, charging stations and complaints.</p>
+        </section>
+        <section>
+            <h2>System Overview</h2>
+            <div class="grid">
+                <div class="card">
+                    <p>Customers</p>
+                    <h3 data-stat="admin-customers">10055</h3><small>Customer accounts</small>
+                </div>
+                <div class="card">
+                    <p>Employees</p>
+                    <h3 data-stat="admin-employees">250</h3><small>Employee accounts</small>
+                </div>
+                <div class="card">
+                    <p>Rickshaws</p>
+                    <h3 data-stat="admin-rickshaws">1000</h3><small>Registered rickshaws</small>
+                </div>
+                <div class="card">
+                    <p>Complaints</p>
+                    <h3 data-stat="admin-complaints">10</h3><small>Customer complaints</small>
+                </div>
+            </div>
+        </section>
+        <section class="panel">
+            <h2>Pending Employee Requests</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminDashboardRequests">
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="panel">
+            <h2>Whole-Day Booking Requests</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Date</th>
+                            <th>Area</th>
+                            <th>Rickshaw No.</th>
+                            <th>Pickup Address</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminDashboardBookings"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 RickshawSync · Admin Portal</footer>
+    <script src="admin.js"></script>
+    <script>
+        adminDashboardRequests();
+        adminDashboardBookings();
+    </script>
+</body>
+
+</html>

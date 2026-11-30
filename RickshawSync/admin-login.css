@@ -1,0 +1,104 @@
+/* Admin Login Page */
+:root {
+    --primary: #5b4b9a;
+    --primary-dark: #45377d;
+    --light: #f0edfa;
+    --dark: #33265f;
+    --background: #f5f7fa;
+    --text: #203040;
+    --muted: #687786;
+    --border: #dfe6ec;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f0edfa, #f5f7fa);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.auth-main {
+    max-width: 500px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+.auth-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 28px;
+    box-shadow: 0 8px 22px #33265f12;
+}
+
+.auth-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo {
+    width: 75px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.auth-title h1 {
+    color: var(--dark);
+    font-size: 30px;
+    margin: 8px 0 5px;
+}
+
+.auth-title p {
+    color: var(--muted);
+    margin: 0;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border: 3px solid #cad5df;
+    border-radius: 7px;
+    background: white;
+    color: var(--text);
+    font: 14px Arial, sans-serif;
+}
+
+input:focus {
+    outline: 2px solid var(--light);
+    border-color: var(--primary);
+}
+
+.form-actions {
+    margin-top: 20px;
+}
+
+button {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 15px;
+    font: bold 14px Arial, sans-serif;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+
+

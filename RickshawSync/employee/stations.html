@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stations |RickshawSync</title>
+    <link rel="stylesheet" href="stations.css">
+</head>
+
+<body>
+    <header>
+        <a href="dashboard.html" class="link">
+            <img src="../images/rickshaw.jpg" alt="RickshawSync logo" class="logo">
+            <p><b>RickshawSync</b>
+                <small>Employee Portal</small></p>
+        </a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registration.html">Rickshaw Registration</a>
+            <a href="stations.html" class="active">Area & Stations</a>
+            <a href="requests.html">Employee Requests</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+    <main>
+        <section class="station">
+            <small>AREA AND STATION MANAGEMENT</small>
+            <h1>Assign Area and Charging Station</h1>
+            <p>Charging stations are created by Admin. Employees can assign a station to each rickshaw.</p>
+        </section>
+        <section class="panel">
+            <h2>Change Rickshaw Area or Station</h2>
+            <form id="assignmentForm" onsubmit="return validateAreaStationChange()">
+                <div class="grid">
+                    <div>
+                        <label for="assignRickshawNo">Rickshaw Number</label>
+                        <input type="text" id="assignRickshawNo" class="assignRickshawNo">
+                    </div>
+                    <div>
+                        <label for="assignArea">New Area</label>
+                        <input type="text" id="assignArea" class="assignArea">
+                    </div>
+                    <div class="charge">
+                        <label for="stationSelect">Charging Station</label>
+
+                         <select id="stationSelect" class="stationSelect">
+                         <option value="">Select Charging Station</option>
+                          <option value="Mirpur">Mirpur Charging Station</option>
+                         <option value="Uttara">Uttara Charging Station</option>
+                         <option value="Dhanmondi">Dhanmondi Charging Station</option>
+                         <option value="Mohammadpur">Mohammadpur Charging Station</option>
+                         </select>
+                         </div>
+                
+                </div>
+                <div class="form_actions">
+                    <input type="submit" value="Validate Area and Station">
+                </div>
+                <p id="error" class="error"></p>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Search Rickshaws by Charging Station</h2>
+            <label for="stationSearch">Station Name</label>
+            <input type="text" id="stationSearch" placeholder="Type station name">
+            <div class="form_actions">
+                <button type="button" onclick="searchStationRickshaws()">Search Station</button>
+                    <button type="button" class="secondary" onclick="showStationRickshaws()">ShowAll</button>
+                </div>
+        <table>
+        <tr>
+            <th>Rickshaw No.</th>
+            <th>Rider</th>
+            <th>Area</th>
+            <th>Charging Station</th>
+        </tr>
+
+         <tbody id="stationRickshaws">
+         <tr>
+             <td>R-101</td>
+             <td>Rahim Ahmed</td>
+             <td>Mirpur</td>
+             <td>Mirpur Charging Station</td>
+        </tr>
+
+        <tr>
+            <td>R-102</td>
+            <td>Karim Hasan</td>
+            <td>Uttara</td>
+            <td>Uttara Charging Station</td>
+        </tr>
+
+        <tr>
+            <td>R-103</td>
+            <td>Abdul Karim</td>
+            <td>Dhanmondi</td>
+            <td>Dhanmondi Charging Station</td>
+        </tr>
+
+        <tr>
+            <td>R-104</td>
+            <td>Hasan Ali</td>
+            <td>Mohammadpur</td>
+            <td>Mohammadpur Charging Station</td>
+        </tr>
+              </tbody>
+              </table>
+    
+        </section>
+    </main>
+    <footer>© 2026 RickshawSync · Employee Portal </footer>
+    <script src="employee.js"></script>
+</body>
+</html>
