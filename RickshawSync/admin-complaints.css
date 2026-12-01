@@ -1,11 +1,12 @@
-/* Styles for admin/stations.html */
+
+/* Styles for admin-complaints.html */
 
 :root {
     --primary: #5b4b9a;
     --primary-dark: #45377d;
     --light: #dfd8f7;
     --dark: #33265f;
-    --background: #f5f7fa;
+    --background: #f5f0fa;
     --text: #203040;
     --muted: #444e58;
     --border: #dfe6ec;
@@ -86,7 +87,6 @@ main {
     padding: 26px 20px 25px;
 }
 
-
 .hero {
     background: var(--light);
     border: 1px solid #dcd5f0;
@@ -110,14 +110,8 @@ main {
     font-weight: bold;
 }
 
-
 section {
     margin-bottom: 36px;
-}
-
-h2 {
-    font-size: 21px;
-    margin: 0 0 14px;
 }
 
 .panel {
@@ -125,56 +119,29 @@ h2 {
     border: 1px solid var(--border);
     border-radius: 11px;
     padding: 20px;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
 }
 
 .panel h2 {
     margin-top: 0;
+    color: #685aa3;
+    font-size: 21px;
 }
 
-#adminStationForm {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.station-fields {
-    width: 50%;
-}
-
-.station-row {
+#complaintForm {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 150px 1fr;
     gap: 12px;
-}
-
-.station-fields label {
-    display: block;
-    margin: 10px 0 5px;
-}
-
-.station-fields input,
-.station-fields textarea {
-    width: 100%;
-}
-
-.form-actions {
-    width: 50%;
-    display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 12px;
-    margin: 0;
 }
 
 label {
     font-size: 14px;
     font-weight: bold;
-    margin: 10px 0 5px;
 }
 
 input[type="text"],
-textarea {
+select {
     width: 100%;
     padding: 10px 11px;
     border: 1px solid #cad5df;
@@ -184,25 +151,33 @@ textarea {
     font: 14px Arial, sans-serif;
 }
 
-textarea {
-    min-height: 85px;
-    resize: vertical;
+input[readonly] {
+    background: #f0f1f4;
+    color: #5f6972;
 }
 
 input:focus,
-textarea:focus {
+select:focus {
     outline: 2px solid var(--light);
     border-color: var(--primary);
 }
 
+.form-actions {
+    grid-column: 1 / 3;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
 input[type="submit"],
 input[type="reset"] {
-    display: inline-block;
+    width: auto;
     background: var(--primary);
     color: white;
     border: 0;
     border-radius: 7px;
-    padding: 10px 45px;
+    padding: 10px 22px;
     font: bold 14px Arial, sans-serif;
     cursor: pointer;
 }
@@ -213,7 +188,6 @@ input[type="submit"]:hover {
 
 input[type="reset"] {
     background: #778494;
-    padding: 10px 80px;
 }
 
 input[type="reset"]:hover {
@@ -242,16 +216,27 @@ td {
 }
 
 th {
-    background: #cfcfcf;
-    color: #4d5c6b;
+    background: #e4e3e4;
+    color: #533f64;
 }
 
 tbody tr:hover {
-    background: #fafbfd;
+    background: #a4a5a5;
 }
+
+tbody tr {
+    cursor: pointer;
+}
+
+.status {
+    background: #fff1d2;
+    color: #9a6000;
+}
+
 
 footer {
     border-top: 1px solid var(--border);
+    margin-top: 80px;
     padding: 18px;
     text-align: center;
     color: #7b8a97;

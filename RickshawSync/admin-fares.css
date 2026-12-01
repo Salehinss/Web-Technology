@@ -1,8 +1,9 @@
 
-/* Styles for admin/dashboard.html */
+/* Styles for admin-fares.html */
 
 :root {
     --primary: #5b4b9a;
+    --primary-dark: #45377d;
     --light: #dfd8f7;
     --dark: #33265f;
     --background: #f5f7fa;
@@ -116,53 +117,82 @@ h2 {
     margin: 0 0 14px;
 }
 
-h3 {
-    margin-top: 0;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
-}
-
-.card{
-    background: rgb(235, 210, 255);
-    border: 1px solid var(--border);
-    border-radius: 11px;
-    padding: 20px;
-}
-
 .panel {
     background: white;
     border: 1px solid var(--border);
     border-radius: 11px;
     padding: 20px;
-}
-
-.card h3 {
-    color: var(--primary);
-    font-size: 25px;
-    margin: 4px 0;
-}
-
-.card p {
-    color: #49525a;
-    margin: 0 0 7px;
-    font-weight: bold;
-}
-
-.card small {
-    color: var(--muted);
-}
-
-.panel {
     margin-bottom: 20px;
 }
 
 .panel h2 {
     margin-top: 0;
+    color: #685aa3;
 }
+
+
+#adminFareForm {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 150px 220px;
+    gap: 12px 10px;
+    align-items: center;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cad5df;
+    border-radius: 7px;
+}
+
+input:focus {
+    outline: 2px solid var(--light);
+    border-color: var(--primary);
+}
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+
+input[type="submit"],
+input[type="reset"] {
+    background: var(--primary);
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 75px;
+    font: bold 14px Arial, sans-serif;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: var(--primary-dark);
+}
+
+input[type="reset"] {
+    background: #778494;
+}
+
+input[type="reset"]:hover {
+    background: #606b79;
+}
+
 
 .table-wrap {
     width: 100%;
@@ -185,8 +215,8 @@ td {
 }
 
 th {
-    background: #f6f8fa;
-    color: #4d5c6b;
+    background: #e4e3e4;
+    color: #533f64;
 }
 
 tbody tr:hover {
@@ -195,6 +225,7 @@ tbody tr:hover {
 
 footer {
     border-top: 1px solid var(--border);
+    margin-top: 120px;
     padding: 18px;
     text-align: center;
     color: #7b8a97;

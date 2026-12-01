@@ -1,14 +1,12 @@
-
-/* Styles for admin/admins.html */
-
+/* Styles for employee-stations.html */
 :root {
-    --primary: #5b4b9a;
-    --primary-dark: #45377d;
-    --light: #dfd8f7;
-    --dark: #33265f;
-    --background: #f5f0fa;
+    --primary: #bd5d37;
+    --primary-dark: #984426;
+    --light: #fff0e9;
+    --dark: #743a2a;
+    --background: #f5f7fa;
     --text: #203040;
-    --muted: #444e58;
+    --muted: #687786;
     --border: #dfe6ec;
 }
 
@@ -25,7 +23,7 @@ body {
 }
 
 header {
-    background: rgb(235, 210, 255);
+    background: white;
     border-bottom: 1px solid var(--border);
     padding: 12px 22px;
     display: flex;
@@ -35,7 +33,7 @@ header {
     flex-wrap: wrap;
 }
 
-.brand {
+.link {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -49,12 +47,12 @@ header {
     object-fit: contain;
 }
 
-.brand b {
+.link b {
     display: block;
     font-size: 21px;
 }
 
-.brand small {
+.link small {
     color: var(--muted);
 }
 
@@ -65,53 +63,69 @@ nav {
 }
 
 nav a {
-    color: #4c5966;
+    color: #445668;
     padding: 9px 11px;
     text-decoration: none;
     font-size: 14px;
-    font-weight: bold;
     border-radius: 7px;
 }
 
 nav a:hover,
 nav a.active {
-    background: rgb(43, 41, 41);
-    color: rgb(218, 215, 224);
+    background: var(--light);
+    color: var(--primary);
 }
 
 main {
     max-width: 1200px;
     margin: auto;
-    padding: 26px 20px 25px;
+    padding: 26px 20px 45px;
 }
 
-.hero {
+.station {
     background: var(--light);
-    border: 1px solid #dcd5f0;
+    border: 1px solid #f0d6ca;
     border-radius: 13px;
     padding: 28px;
     margin-bottom: 25px;
 }
 
-.hero h1 {
+.station h1 {
     margin: 5px 0 8px;
     font-size: 30px;
 }
 
-.hero p {
-    color: #53616d;
+.station p {
+    color: #607180;
     margin: 0 0 15px;
 }
 
-.hero small {
+.station small {
     color: var(--primary);
     font-weight: bold;
 }
 
 section {
-    margin-bottom: 36px;
+    margin-bottom: 26px;
 }
 
+h2 {
+    font-size: 21px;
+    margin: 0 0 14px;
+}
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
 .panel {
     background: white;
     border: 1px solid var(--border);
@@ -119,47 +133,8 @@ section {
     padding: 20px;
     margin-bottom: 20px;
 }
-
-.panel h2 {
-    margin-top: 0;
-    color: #685aa3;
-    font-size: 21px;
-}
-
-label {
-    display: block;
-    font-size: 14px;
-    font-weight: bold;
-    margin: 10px 0 5px;
-}
-
-input[type="text"],
-input[type="email"],
-select {
-    width: 100%;
-    padding: 10px 11px;
-    border: 1px solid #cad5df;
-    border-radius: 7px;
-    background: white;
-    color: var(--text);
-    font: 14px Arial, sans-serif;
-}
-
-input:focus,
-select:focus {
-    outline: 2px solid var(--light);
-    border-color: var(--primary);
-}
-
-.form-actions {
-    margin-top: 16px;
-    display: flex;
-    gap: 9px;
-    flex-wrap: wrap;
-}
-
-input[type="submit"],
-input[type="reset"] {
+button,
+input[type="submit"] {
     display: inline-block;
     background: var(--primary);
     color: white;
@@ -169,22 +144,46 @@ input[type="reset"] {
     font: bold 14px Arial, sans-serif;
     cursor: pointer;
 }
-
+button:hover,
 input[type="submit"]:hover {
     background: var(--primary-dark);
 }
 
-input[type="reset"] {
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+button.secondary {
     background: #778494;
 }
-
-input[type="reset"]:hover {
-    background: #606b79;
+button.secondary:hover {
+    background: #5d6b7a;
+}
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px 11px;
+    border: 1px solid #cad5df;
+    border-radius: 7px;
+    background: white;
+    color: var(--text);
+    font: 14px Arial, sans-serif;
+}
+input:focus,
+select:focus {
+    outline: 2px solid var(--light);
+    border-color: var(--primary);
 }
 
-.table-wrap {
-    width: 100%;
-    overflow-x: auto;
+
+.form_actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
 }
 
 table {
@@ -203,14 +202,13 @@ td {
 }
 
 th {
-    background: #e4e3e4;
-    color: #533f64;
+    background: #f6f8fa;
+    color: #4d5c6b;
 }
 
 tbody tr:hover {
     background: #fafbfd;
 }
-
 
 footer {
     border-top: 1px solid var(--border);
@@ -218,4 +216,25 @@ footer {
     text-align: center;
     color: #7b8a97;
     font-size: 12px;
+}
+@media (max-width: 650px) {
+    header {
+        padding: 12px 14px;
+    }
+
+    main {
+        padding: 18px 14px 35px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+   .station {
+    padding: 21px;
+}
+
+.station h1 {
+    font-size: 25px;
+}
 }
